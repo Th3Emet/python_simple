@@ -44,3 +44,5 @@ if start_game == "yes":
    display_rules()
    number = random.randint(1, 100)
    play_game(number)
+else:
+    exit(0)
