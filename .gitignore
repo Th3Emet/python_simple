@@ -64,3 +64,5 @@ tmp/
 # Local databases
 *.sqlite3
 *.db
+.vs/python_simple.slnx/FileContentIndex/7d927fdb-f617-47d6-b050-73c963a0adf5.vsidx
+/.vs
